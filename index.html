@@ -282,10 +282,25 @@ footer{background:#0f1114;color:#9aa0a9;padding:64px 0 30px}
 header.nav.solid .brand-logo{height:46px}
 .foot-logo{height:66px}
 #intro .ilogo{width:min(80vw,440px);height:auto;display:block;opacity:0;animation:fadein .7s ease .15s forwards}
+
+/* FAQ (18 Dec 2026) */
+.faq-wrap{max-width:880px}
+.faq .sec-head{margin-bottom:28px}
+.faq-list{display:grid;gap:12px}
+.faq-item{background:var(--paper);border:1px solid var(--bone-2);border-radius:var(--radius)}
+.faq-item summary{list-style:none;cursor:pointer;display:flex;align-items:center;justify-content:space-between;gap:16px;padding:18px 22px;font-weight:600;font-size:16.5px;line-height:1.4;color:var(--ink)}
+.faq-item summary::-webkit-details-marker{display:none}
+.faq-item summary svg{width:20px;height:20px;flex:0 0 20px;color:var(--accent);transition:transform .2s}
+.faq-item[open] summary svg{transform:rotate(180deg)}
+.faq-item summary:focus-visible{outline:2px solid var(--accent);outline-offset:2px;border-radius:var(--radius)}
+.faq-item p{padding:0 22px 20px;color:var(--txt-soft);font-size:15.5px}
+@media(max-width:680px){.faq-item summary{padding:16px 18px}.faq-item p{padding:0 18px 18px}}
 </style>
 <style>
 .service-detail-list{list-style:none;padding:0;margin:20px 0 0}.service-detail-list li+li{margin-top:20px;padding-top:18px;border-top:1px solid #2222}.service-detail-list strong{display:block;font-size:17px;margin-bottom:6px}.service-detail-list p{margin:0}.garage-partners{padding:64px 0}.garage-partners>.wrap{display:flex;align-items:center;justify-content:space-between;gap:40px}.partner-heading{max-width:440px}.partner-heading h2{font-size:clamp(26px,3vw,36px);line-height:1.2}.partner-heading p{margin-top:15px}.partner-logos{display:flex;align-items:center;justify-content:center;gap:28px;flex-wrap:wrap}.partner-logos figure{margin:0;text-align:center}.partner-logos figure>img{width:130px;height:92px;object-fit:contain;margin:auto}.partner-logos figcaption{font-size:13px;margin-top:14px}.afterpay-crop{width:180px;height:63px;overflow:hidden;position:relative;margin:14px auto 15px}.afterpay-crop img{position:absolute;width:200px;height:200px;max-width:none;left:-10px;top:-69px}#contact .t a{overflow-wrap:anywhere}.contact-card>a:last-child{margin-top:12px}@media(max-width:900px){.garage-partners>.wrap{flex-direction:column;text-align:center}.partner-heading{max-width:600px}}@media(max-width:540px){.partner-logos{gap:28px 20px}.partner-logos figure>img{width:110px}.service-detail-list strong{font-size:16px}}
-</style></head>
+</style>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Do you do WOF inspections in Otautau?","acceptedAnswer":{"@type":"Answer","text":"Yes. We do Warrant of Fitness inspections and compliance repairs for vehicles, trailers and road motorbikes at our workshop on Main Street, Otautau. Call 03 225 8537 to book a WOF."}},{"@type":"Question","name":"What vehicles and machinery do you work on?","acceptedAnswer":{"@type":"Answer","text":"We're an all-round rural workshop. We look after cars, utes, 4x4s and light commercial vehicles, UTVs, ATVs and motorbikes, trailers and farm equipment, plus small engines like push mowers, ride-on mowers, water pumps and generators."}},{"@type":"Question","name":"Do you service ATVs, UTVs and motorbikes?","acceptedAnswer":{"@type":"Answer","text":"Yes. We service and repair UTVs, ATVs and all makes and models of motorbikes, and we carry a selection of filters, oils and parts."}},{"@type":"Question","name":"Do you supply and fit tyres?","acceptedAnswer":{"@type":"Answer","text":"Yes. We supply, fit and balance off-road tyres, and we do UTV, ATV, motorbike and farm trailer tyres suited to Southland conditions. We also do puncture repairs and carry a selection of tubes."}},{"@type":"Question","name":"Can you weld farm gates and trailers?","acceptedAnswer":{"@type":"Answer","text":"Yes. We do welding for farm gates, trailers and milk sock cages, plus plastic welding for calf feeders and similar equipment."}},{"@type":"Question","name":"Can you diagnose engine problems?","acceptedAnswer":{"@type":"Answer","text":"Yes. We use scan-tool diagnostics to troubleshoot engine management issues. Diagnostics and repairs are done properly, including the jobs other garages couldn't find."}},{"@type":"Question","name":"Where are you and when are you open?","acceptedAnswer":{"@type":"Answer","text":"We're at 145-147 Main Street, Otautau, Southland 9610. The workshop is open Monday to Friday, 8am to 5pm. Drop-offs are welcome during workshop hours, just give us a bell first."}},{"@type":"Question","name":"How do I book a job?","acceptedAnswer":{"@type":"Answer","text":"Call the workshop on 03 225 8537, call Keith on 027 228 9375, or email central.garage@xtra.co.nz. Not sure what you need? Describe it and we'll tell you what's involved before any work starts."}},{"@type":"Question","name":"What payment options do you take?","acceptedAnswer":{"@type":"Answer","text":"We accept Farmlands Card, Afterpay and major credit cards. We're also members of the Motor Trade Association (MTA)."}}]}</script>
+</head>
 <body>
 <!-- INTRO -->
 <div id="intro">
@@ -301,6 +316,7 @@ header.nav.solid .brand-logo{height:46px}
 <a class="link" href="#about">About</a>
 <a class="link" href="#crew">The Crew</a>
 <a class="link" href="#reviews">Reviews</a>
+<a class="link" href="#faq">FAQ</a>
 <a class="link" href="#contact">Contact</a>
 <a class="nav-cta" href="tel:+6432258537">
 <svg fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.9.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"></path></svg>
@@ -318,6 +334,7 @@ header.nav.solid .brand-logo{height:46px}
 <a href="#about">About</a>
 <a href="#crew">The Crew</a>
 <a href="#reviews">Reviews</a>
+<a href="#faq">FAQ</a>
 <a href="#contact">Contact</a>
 <a class="mcall" href="tel:+6432258537">
 <svg fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.9.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"></path></svg>
@@ -493,7 +510,28 @@ header.nav.solid .brand-logo{height:46px}
 </div>
 </section>
 <!-- CONTACT -->
-<section aria-label="Membership and payment options" class="garage-partners band-paper"><div class="wrap"><div class="partner-heading"><h2>MTA members. Flexible ways to pay.</h2><p>We accept Farmlands Card, Afterpay and major credit cards.</p></div><div class="partner-logos"><figure><img alt="MTA Assured" src="img/mta.png"/><figcaption>MTA members</figcaption></figure><figure><img alt="Farmlands" src="img/farmlands.webp"/><figcaption>Farmlands Card accepted</figcaption></figure><figure><div class="afterpay-crop"><img alt="Afterpay" src="img/afterpay.png"/></div><figcaption>Afterpay available</figcaption></figure></div></div></section><section class="sec band-dark" id="contact">
+<section aria-label="Membership and payment options" class="garage-partners band-paper"><div class="wrap"><div class="partner-heading"><h2>MTA members. Flexible ways to pay.</h2><p>We accept Farmlands Card, Afterpay and major credit cards.</p></div><div class="partner-logos"><figure><img alt="MTA Assured" src="img/mta.png"/><figcaption>MTA members</figcaption></figure><figure><img alt="Farmlands" src="img/farmlands.webp"/><figcaption>Farmlands Card accepted</figcaption></figure><figure><div class="afterpay-crop"><img alt="Afterpay" src="img/afterpay.png"/></div><figcaption>Afterpay available</figcaption></figure></div></div></section>
+<!-- FAQ -->
+<section class="sec band-bone faq" id="faq">
+<div class="wrap faq-wrap">
+<div class="sec-head reveal">
+<span class="eyebrow">Questions</span>
+<h2>Common questions</h2>
+</div>
+<div class="faq-list reveal">
+<details class="faq-item" open><summary><span>Do you do WOF inspections in Otautau?</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></summary><p>Yes. We do Warrant of Fitness inspections and compliance repairs for vehicles, trailers and road motorbikes at our workshop on Main Street, Otautau. Call 03 225 8537 to book a WOF.</p></details>
+<details class="faq-item"><summary><span>What vehicles and machinery do you work on?</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></summary><p>We're an all-round rural workshop. We look after cars, utes, 4x4s and light commercial vehicles, UTVs, ATVs and motorbikes, trailers and farm equipment, plus small engines like push mowers, ride-on mowers, water pumps and generators.</p></details>
+<details class="faq-item"><summary><span>Do you service ATVs, UTVs and motorbikes?</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></summary><p>Yes. We service and repair UTVs, ATVs and all makes and models of motorbikes, and we carry a selection of filters, oils and parts.</p></details>
+<details class="faq-item"><summary><span>Do you supply and fit tyres?</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></summary><p>Yes. We supply, fit and balance off-road tyres, and we do UTV, ATV, motorbike and farm trailer tyres suited to Southland conditions. We also do puncture repairs and carry a selection of tubes.</p></details>
+<details class="faq-item"><summary><span>Can you weld farm gates and trailers?</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></summary><p>Yes. We do welding for farm gates, trailers and milk sock cages, plus plastic welding for calf feeders and similar equipment.</p></details>
+<details class="faq-item"><summary><span>Can you diagnose engine problems?</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></summary><p>Yes. We use scan-tool diagnostics to troubleshoot engine management issues. Diagnostics and repairs are done properly, including the jobs other garages couldn't find.</p></details>
+<details class="faq-item"><summary><span>Where are you and when are you open?</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></summary><p>We're at 145-147 Main Street, Otautau, Southland 9610. The workshop is open Monday to Friday, 8am to 5pm. Drop-offs are welcome during workshop hours, just give us a bell first.</p></details>
+<details class="faq-item"><summary><span>How do I book a job?</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></summary><p>Call the workshop on 03 225 8537, call Keith on 027 228 9375, or email central.garage@xtra.co.nz. Not sure what you need? Describe it and we'll tell you what's involved before any work starts.</p></details>
+<details class="faq-item"><summary><span>What payment options do you take?</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></summary><p>We accept Farmlands Card, Afterpay and major credit cards. We're also members of the Motor Trade Association (MTA).</p></details>
+</div>
+</div>
+</section>
+<section class="sec band-dark" id="contact">
 <div class="wrap">
 <div class="sec-head reveal">
 <span class="eyebrow">Get in touch</span>
